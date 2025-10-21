@@ -7,7 +7,7 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 
 <img width="750" height="823" alt="image" src="https://github.com/user-attachments/assets/de216dd6-d4c7-4f65-a7b6-30a4fd39ae8e" />
 
-**Milestone (2018)** Development of the Pivot.City DLT/Permissioned Blockchain (Hyperledger Fabric Permissioned Blockchain) using the InJ Methodologies. Shut down project in 2023 due to chaincode issues and clients wanted their own permissioned blockchain versus sharing a permissioned. Self sovereignty, privacy, and interoperability were concerns. Early on the hype cyclce and pre-AI adoption. Much of what I learned here established the foundation of knowledge for blockchain, digital currency, and early forms of applied cognitive computing enabling me to present at Florida's First Bitcoin and Blockchain Summit/Conference.
+**Milestone (2018)** Development of the Pivot.City DLT/Permissioned Blockchain (Hyperledger Fabric Permissioned Blockchain) using the InJ Methodologies. Shut down project in 2023 due to chaincode issues and clients wanted their own permissioned blockchain versus sharing a permissioned. Self sovereignty, privacy, and interoperability were concerns. Early on the hype cyclce and pre-AI adoption. Much of what I learned here established the foundation of knowledge for blockchain, digital currency, and early forms of applied cognitive computing enabling me to present at Florida's First Bitcoin and Blockchain Summit/Conference. https://riseits.com/case-study/pivot-city/
 
 ![FL-Blockchain](https://github.com/user-attachments/assets/8a5b38ec-0f5f-4ab2-8459-9b0fd7173516)
 
