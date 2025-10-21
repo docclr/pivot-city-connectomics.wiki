@@ -1,0 +1,16 @@
+Welcome to the pivot-city-connectomics wiki by Carlton L. Robinson, DBA
+**Timeline (2009/10)** My early foundation for understanding entrepreneur support was the Lean Start-Up Methodology. After adopting I was fortuate to become a mentor for Lean StartUp Week (2017) in San Francisco.
+
+This work evolved from my own development of a Unified Modeling Language (2011) that was depicted as the Innovator's Experience (InX, 2016) and transformed into the Innovator's Journey (InJ, 2018). I wrote my own fieldbook to capture my experience as a resource providers who sought an improved way to support entrepreneurs with betters tools and workflows. 
+
+<img width="750" height="823" alt="image" src="https://github.com/user-attachments/assets/de216dd6-d4c7-4f65-a7b6-30a4fd39ae8e" />
+
+**Milestone (2018)** Development of the Pivot.City DLT/Permissioned Blockchain (Hyperledger Fabric Permissioned Blockchain) using the InJ Methodologies. Shut down project in 2023 due to chaincode issues and clients wanted their own permissioned blockchain versus sharing a permissioned. Self sovereignty, privacy, and interoperability were concerns. Early on the hype cyclce and pre-AI adoption.
+
+**Milestone (2022)** Development of Pretrained GPTs/ Learning Paths using ChatGPT.
+**Milestone (2024)** Entrepreneur Connectome Methodology to establish Future Directions in Connectomic Research
+<img width="1280" height="720" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /> 
+<img width="752" height="640" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
+
+
+Milestone (2025) 
