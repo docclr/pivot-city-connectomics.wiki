@@ -1,4 +1,6 @@
 Welcome to the pivot-city-connectomics wiki by Carlton L. Robinson, DBA
+<img width="624" height="351" alt="InJ-4 Pillars History" src="https://github.com/user-attachments/assets/982d5fa1-85f3-4397-845a-85c815f56228" />
+
 **Timeline (2009/10)** My early foundation for understanding entrepreneur support was the Lean Start-Up Methodology. After adopting I was fortuate to become a mentor for Lean StartUp Week (2017) in San Francisco.
 
 This work evolved from my own development of a Unified Modeling Language (2011) that was depicted as the Innovator's Experience (InX, 2016) and transformed into the Innovator's Journey (InJ, 2018). I wrote my own fieldbook to capture my experience as a resource providers who sought an improved way to support entrepreneurs with betters tools and workflows. 
