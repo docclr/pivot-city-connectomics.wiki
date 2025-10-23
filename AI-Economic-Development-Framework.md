@@ -1,0 +1,24 @@
+
+**Defintion:**
+
+The AI Economic Development Framework, authored by Carlton L. Robinson, DBA, focuses on leveraging a range of artificial intelligences to enhance productivity, competitiveness, and innovation of the region's industries and institutions.
+
+**Knowledge Framing:**
+> 1. AI Applications are specific software programs using AI to perform tasks. 
+> 1. AI Education is the process of learning these skills and technologies.
+> 1. AI Skills are the abilities needed to develop and use AI throughout the workforce.
+> 1. AI Technology products and services are the professional offerings that provide AI-powered solutions. 
+> 1. AI Skills are the abilities needed to develop and use AI throughout the workforce.  
+> 1. Applied AI is the practical, real-world implementation of existing AI tools to solve problems. 
+
+**Concept:**
+
+Focused on applications of AI technologies to economic development systems through automation, optimization, and augmentation of existing processes to stimulate growth and attract investments.
+
+**Components:** AI Thesis, AI Education Framework, and AI Readiness Framework
+> * Jacksonville (FL) AI Thesis- AI adoption across the Jacksonville region’s industry clusters will increase competitiveness, algorithmic commerce participation, and attract investment & talent while creating spillover effects for education and entrepreneurship.
+> * Jacksonville (FL) AI Education Framework- emphasis on Applied AI at three levels Enterprise Leaders; Small and Medium Enterprises; and 
+> * AI Champions of the Workforce (Certifications | Micro-Learning | Advanced Education)
+> * Jacksonville (FL) AI Readiness Framework: Cultivation*, Ethics & Social Impact, Governance & Security, Infrastructure & Data Ecosystem, Innovation*, Talent*
+
+
