@@ -5,6 +5,7 @@ The AI Economic Development Framework, authored by Carlton L. Robinson, DBA, foc
 
 **Knowledge Framing:**
 > 1. AI Applications are specific software programs using AI to perform tasks. 
+> 1. AI Domanins are physical AI that can act on the world, while virtual AI can process and communicate information about it.
 > 1. AI Education is the process of learning these skills and technologies.
 > 1. AI Skills are the abilities needed to develop and use AI throughout the workforce.
 > 1. AI Technology products and services are the professional offerings that provide AI-powered solutions. 
