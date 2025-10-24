@@ -1,5 +1,5 @@
 
-<img width="1536" height="1024" alt="Pivot City AI Ecosystem Map" src="https://github.com/user-attachments/assets/0138189f-c9b3-4407-bd91-6b72e4bb1c8e" />
+<img width="800" height="500" alt="Pivot City AI Ecosystem Map" src="https://github.com/user-attachments/assets/0138189f-c9b3-4407-bd91-6b72e4bb1c8e" />
 
 **Defintion:**
 
