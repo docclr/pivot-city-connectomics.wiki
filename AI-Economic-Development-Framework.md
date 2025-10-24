@@ -17,7 +17,7 @@ The AI Economic Development Framework, authored by Carlton L. Robinson, DBA, foc
 
 Focused on applications of AI technologies to economic development systems through automation, optimization, and augmentation of existing processes to stimulate growth and attract investments.
 
-**Components:** AI Thesis, AI Education Framework, and AI Readiness Framework
+**AI Economic Development Components:** AI Thesis, AI Education Framework, and AI Readiness Framework
 > * Jacksonville (FL) AI Thesis- AI adoption across the Jacksonville region’s industry clusters will increase competitiveness, algorithmic commerce participation, and attract investment & talent while creating spillover effects for education and entrepreneurship.
 > * Jacksonville (FL) AI Education Framework- emphasis on Applied AI at three levels Enterprise Leaders; Small and Medium Enterprises; and 
 > * AI Champions of the Workforce (Certifications | Micro-Learning | Advanced Education)
