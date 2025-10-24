@@ -1,4 +1,6 @@
 
+<img width="1536" height="1024" alt="Pivot City AI Ecosystem Map" src="https://github.com/user-attachments/assets/0138189f-c9b3-4407-bd91-6b72e4bb1c8e" />
+
 **Defintion:**
 
 The AI Economic Development Framework, authored by Carlton L. Robinson, DBA, focuses on leveraging a range of artificial intelligences to enhance productivity, competitiveness, and innovation of the region's industries and institutions.
