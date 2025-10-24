@@ -8,7 +8,6 @@ The AI Economic Development Framework, authored by Carlton L. Robinson, DBA, foc
 > 1. AI Education is the process of learning these skills and technologies.
 > 1. AI Skills are the abilities needed to develop and use AI throughout the workforce.
 > 1. AI Technology products and services are the professional offerings that provide AI-powered solutions. 
-> 1. AI Skills are the abilities needed to develop and use AI throughout the workforce.  
 > 1. Applied AI is the practical, real-world implementation of existing AI tools to solve problems. 
 
 **Concept:**
