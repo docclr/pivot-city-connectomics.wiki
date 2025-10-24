@@ -18,7 +18,7 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 <img width="500" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
 
 
-**Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > The Future of Entrepreneuring (2026).
+**Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > The Future of Entrepreneuring (2026-Below).
 
 <img width="524" height="636" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" />
 
