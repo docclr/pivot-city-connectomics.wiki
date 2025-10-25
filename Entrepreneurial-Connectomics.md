@@ -14,11 +14,11 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 **Milestone (2022)** Development of Pretrained GPTs/ Learning Paths using ChatGPT.
 
 **Milestone (2024)** Entrepreneur Connectome Methodology to establish Future Directions in Connectomic Research
-<img width="500" height="420" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /> <img width="500" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
+<img width="450" height="420" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /> <img width="450" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
 
 
 **Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > The Future of Entrepreneuring (2026-Below).
 
-<img width="524" height="436" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" />
+<img width="424" height="436" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" />
 
 
