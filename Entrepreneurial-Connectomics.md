@@ -7,19 +7,18 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/de216dd6-d4c7-4f65-a7b6-30a4fd39ae8e" />
 
-**Milestone (2018)** Development of the Pivot.City DLT/Permissioned Blockchain (Hyperledger Fabric Permissioned Blockchain) using the InJ Methodologies. Shut down project in 2023 due to chaincode issues and clients wanted their own permissioned blockchain versus sharing a permissioned. Self sovereignty, privacy, and interoperability were concerns. Early on the hype cyclce and pre-AI adoption. Much of what I learned here established the foundation of knowledge for blockchain, digital currency, and early forms of applied cognitive computing enabling me to present at Florida's First Bitcoin and Blockchain Summit/Conference. https://riseits.com/case-study/pivot-city/
+**Milestone (2018)** Development of the Pivot.City DLT/Permissioned Blockchain (Hyperledger Fabric Permissioned Blockchain) using the InJ Methodologies. Shut down project in 2023 due to chaincode issues and clients wanted their own permissioned blockchain versus sharing a permissioned. Self-sovereignty, privacy, and interoperability were concerns. Early on the hype cyclce and pre-AI adoption. Much of what I learned here established the foundation of knowledge for blockchain, digital currency, and early forms of applied cognitive computing enabling me to present at Florida's First Bitcoin and Blockchain Summit/Conference. https://riseits.com/case-study/pivot-city/
 
 ![FL-Blockchain](https://github.com/user-attachments/assets/8a5b38ec-0f5f-4ab2-8459-9b0fd7173516)
 
 **Milestone (2022)** Development of Pretrained GPTs/ Learning Paths using ChatGPT.
 
 **Milestone (2024)** Entrepreneur Connectome Methodology to establish Future Directions in Connectomic Research
-<img width="500" height="420" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /> 
-<img width="500" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
+<img width="500" height="420" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /> <img width="500" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
 
 
 **Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > The Future of Entrepreneuring (2026-Below).
 
-<img width="524" height="636" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" />
+<img width="524" height="436" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" />
 
 
