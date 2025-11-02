@@ -17,15 +17,15 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 <img width="400" height="380" alt="Entrepreneur Connectomics Research" src="https://github.com/user-attachments/assets/b5c305bd-7d4c-404e-9f4f-5ada5d6e5e24" /><img width="430" height="400" alt="SME Cognitive Computing" src="https://github.com/user-attachments/assets/c24e4045-fb43-4195-a291-c13683e5036a" />
 
 
-**Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > The Future of Entrepreneuring Operating System (Cognitive Lean Loop-Advancing the Lean Startup Method)
+**Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > Autopoiesis (Continuous)
 
 <img width="424" height="436" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" /> 
 <img width="394" height="436" alt="Cognitive Lean Loop Matrix" src="https://github.com/user-attachments/assets/72b236c3-4d35-42ec-a5f7-eb7093c12e2e" />
 
-The Last Mile Completion of Entrepreneuring (2026 and beyond)
+The Last Mile Completion = Entrepreneurial Autopoiesis (2026 and beyond)
 <img width="700" height="500" alt="PCTY CoEvolution Model" src="https://github.com/user-attachments/assets/f62f92aa-8e27-4d22-9a44-95813ec37554" />
 
-Learn more about the Last Mile Completion: https://medium.com/@docclr/pivot-city-future-of-entrepreneuring-foe-1b655fd419c9
+Learn more about Entrepreneur Autopoiesis: https://medium.com/@docclr/pivot-city-future-of-entrepreneuring-foe-1b655fd419c9
 
 
 
