@@ -25,7 +25,9 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 The Last Mile Completion = Entrepreneurial Autopoiesis (2026 and beyond)
 <img width="700" height="500" alt="PCTY CoEvolution Model" src="https://github.com/user-attachments/assets/f62f92aa-8e27-4d22-9a44-95813ec37554" />
 
-Learn more about Entrepreneur Autopoiesis: https://medium.com/@docclr/pivot-city-future-of-entrepreneuring-foe-1b655fd419c9
+
+Learn more about Entrepreneur Autopoiesis: 
+https://medium.com/@docclr/pivot-city-future-of-entrepreneuring-foe-1b655fd419c9
 
 
 
