@@ -5,11 +5,12 @@
 **Methodology:** Cognitive Lean Loop, this approach is built upon the Lean Startup Methodology. Where the Lean Methodology emphasizes value and growth hypotheses, Pivot.City emphasizes the Coevolution Hypothesis. Sense > Dialogue > **State** > **Compute** > **Prescribe** > Regenerate
 
 **Practical Applications**
-* Capturing the state of a venture H2H vs H2A (Sense > Dialogue > State)
-* Increased velocity of adaptive intelligence for H2H and H2A via Learning Paths (Compute)
-* Prescribing faster pattern recognition from summaries
-* Prescribing individualized feedback
-* Prescribing meta-learning from pretrained models
+* **State:** Capturing the state of a venture H2H vs H2A (Sense > Dialogue > State)
+* **Compute:** Increased velocity of adaptive intelligence for H2H and H2A via AI-Empowered Learning Paths 
+* **Prescribe:**
+> * Prescribing faster pattern recognition from summaries
+> * Prescribing individualized feedback
+> * Prescribing meta-learning from pretrained models
 
 
 
