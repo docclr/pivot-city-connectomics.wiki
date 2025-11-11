@@ -1,0 +1,26 @@
+**Coevolution Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. 
+
+**Testing the hypothesis:** Tracking mutual adaptation and learning speed through Human-AI engagement.​
+
+**Methodology:** Cognitive Lean Loop, this approach is built upon the Lean Startup Methodology. Where the Lean Methodology emphasizes value and growth hypotheses, Pivot.City emphasizes the Coevolution Hypothesis. Sense > Dialogue > **State** > **Compute** > **Prescribe** > Regenerate
+
+**Practical Applications**
+* Capturing the state of a venture H2H vs H2A (Sense > Dialogue > State)
+* Increased velocity of adaptive intelligence for H2H and H2A via Learning Paths (Compute)
+* Prescribing faster pattern recognition from summaries
+* Prescribing individualized feedback
+* Prescribing meta-learning from pretrained models
+
+
+
+
+
+
+
+
+
+
+
+
+
+
