@@ -11,7 +11,7 @@
 * **Prescribe Outputs:**
 > * Prescribing faster pattern recognition from summaries
 > * Prescribing individualized feedback (Entrepreneur Thesis, G2M, etc...)
-> * Prescribing meta-learning from pretrained models (Multi-agent systems via H2H + H2A)
+> * Prescribing meta-learning from pretrained models (Multi-agent systems, P2P, etc...via H2H + H2A)
 
 
 
