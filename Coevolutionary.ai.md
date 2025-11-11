@@ -8,7 +8,7 @@
 * **Context:** Paired AI Input (Human + AI) > Human Only Input
 * **State:** Capturing the state of a venture H2H vs H2A (Sense > Dialogue > State)
 * **Compute:** Increased velocity of adaptive intelligence for H2H and H2A via AI-Empowered Learning Paths 
-* **Prescribe:**
+* **Prescribe Outputs:**
 > * Prescribing faster pattern recognition from summaries
 > * Prescribing individualized feedback (Entrepreneur Thesis, G2M, etc...)
 > * Prescribing meta-learning from pretrained models (Multi-agent systems via H2H + H2A)
