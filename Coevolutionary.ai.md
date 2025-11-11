@@ -1,6 +1,6 @@
 **Coevolutionary.ai** is a method of leveraging Generative AI and a Cognitive Lean Loop to empower entrepreneur support.
 
-**Coevolution Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. Through adaptive experimentation, AI gives us the ability to adjust experimental parameters (value props, customers, live results, etc...) as we work to test and validate hypotheses. The velocity of human compute increases exponentially with effective use of Paired Generative AI.
+**Coevolution Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. Through adaptive experimentation, AI gives us the ability to adjust experimental parameters (value props, customers, live results, etc...) as we work to test and validate hypotheses. As a result, the velocity of human compute increases exponentially with effective use of Paired Generative AI.
 
 **Testing the hypothesis:** Tracking mutual adaptation and learning speed through Human-AI engagement.​
 
