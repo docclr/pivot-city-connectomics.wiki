@@ -26,7 +26,7 @@ The Last Mile Completion = Entrepreneurial Autopoiesis (Coevolution)
 <img width="700" height="500" alt="PCTY CoEvolution Model" src="https://github.com/user-attachments/assets/f62f92aa-8e27-4d22-9a44-95813ec37554" />
 
 
-Learn more about Entrepreneur Autopoiesis: 
+Learn more about Entrepreneur Coevolution: **Coevolution Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. **Test** = tracking mutual adaptation and learning speed through HAI engagement.​ 
 https://medium.com/@docclr/pivot-city-future-of-entrepreneuring-foe-1b655fd419c9
 
 
