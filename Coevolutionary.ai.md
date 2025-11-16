@@ -16,6 +16,7 @@
 > * Prescribing meta-learning from pretrained models (Multi-agent systems, P2P, etc...via H2H + H2A)
 * **Regenerate:** 842-vgc
 
+**Coevolutionary.AI Manifesto:**
 <img width="524" height="524" alt="CoEvManifestoSpectrum" src="https://github.com/user-attachments/assets/57b484f2-f713-4287-8e73-3c2946c551a6" />
 
 
