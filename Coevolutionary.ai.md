@@ -18,7 +18,7 @@
 
 **Human Centered Artificial Intelligence (HAI) Innovation Manifesto:**
 
-![HAI-Delegation](https://github.com/user-attachments/assets/4ea2e928-dcc2-46d1-a05f-cb28521b684e) 
+![HAI-Delegation 350x350](https://github.com/user-attachments/assets/4ea2e928-dcc2-46d1-a05f-cb28521b684e) 
 ![HAI-Adoption](https://github.com/user-attachments/assets/8b6d19e2-5741-44b3-8294-e50314400bcb)
 
 
