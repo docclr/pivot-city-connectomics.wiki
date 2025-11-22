@@ -18,7 +18,9 @@
 
 **Human Centered Artificial Intelligence (HAI) Innovation Manifesto:**
 
-<img width="524" height="524" alt="CoEvManifestoSpectrum" src="https://github.com/user-attachments/assets/57b484f2-f713-4287-8e73-3c2946c551a6" />
+![HAI-Delegation](https://github.com/user-attachments/assets/4ea2e928-dcc2-46d1-a05f-cb28521b684e) 
+![HAI-Adoption](https://github.com/user-attachments/assets/8b6d19e2-5741-44b3-8294-e50314400bcb)
+
 
 
 
