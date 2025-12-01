@@ -1,4 +1,4 @@
-**Origin Story:** Lean Startup Method and Deployment
+**Origin Story:** [text](https://theleanstartup.com/principles)
 
 **System Name Descriptor:** Agentic Entrepreneur Support System
 
