@@ -1,4 +1,4 @@
-**Origin Story:** [text](https://theleanstartup.com/principles)
+**Origin Story:** [The Lean StartUp Principles](https://theleanstartup.com/principles)
 
 **System Name Descriptor:** Agentic Entrepreneur Support System
 
