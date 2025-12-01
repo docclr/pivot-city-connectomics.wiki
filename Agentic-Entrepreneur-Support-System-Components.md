@@ -8,7 +8,7 @@
 
 **Infrastructure:** [Agentic Network Architecture](https://img1.wsimg.com/blobby/go/5666c3ea-7f35-4b25-8dae-0134c8e061fc/downloads/20384493-6f96-49b6-baf3-57957d3839f7/The%2BAESS.pdf?ver=1754334559291)
 
-**Methodology:** Entrepreneur Connectome
+**Methodology:** [Entrepreneur Connectome](https://github.com/docclr/pivot-city-connectomics/wiki/Entrepreneurial-Connectomics)
 
 **Tools:**
 > * 842 Loop
