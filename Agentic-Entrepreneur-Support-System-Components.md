@@ -14,6 +14,6 @@
 > * 842 Loop
 > * Agentic Delegation Process Canvas
 > * Co-entrepreneurship Runbook (M)
-> * Coevolutionary.AI Runbook (V)
+> * [text](url) (V)
 > * Cognitive Lean Loop
 > * x904
