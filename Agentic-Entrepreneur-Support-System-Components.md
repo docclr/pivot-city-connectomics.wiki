@@ -10,7 +10,7 @@
 
 **Methodology:** [Entrepreneur Connectome](https://github.com/docclr/pivot-city-connectomics/wiki/Entrepreneurial-Connectomics)
 
-**Tools:** Facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
+**Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
 > * 842 Loop
 > * Agentic Delegation Process Canvas
 > * Co-entrepreneurship Runbook (M)
