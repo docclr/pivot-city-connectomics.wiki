@@ -14,7 +14,7 @@
 > * 842 Loop
 > * Co-entrepreneurship Runbook (M)
 > * Coevolutionary.AI Canvas
-> * Coevolutionary.AI Matrix
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Cognitive Lean Loop
+> * Network of Trusts Matrix
 > * x904
