@@ -10,6 +10,8 @@
 
 **Methodology:** [Entrepreneur Connectome](https://github.com/docclr/pivot-city-connectomics/wiki/Entrepreneurial-Connectomics)
 
+**HAI Mechanism:** PIAF Framework (Embedded Adaptive Governance)
+
 **Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
 > * 842 Loop
 > * Co-entrepreneurship Runbook (M)
