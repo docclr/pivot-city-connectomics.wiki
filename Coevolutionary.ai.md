@@ -2,7 +2,7 @@
 
 **Coevolutionary.ai Runbook** [Download Core Document](https://static1.squarespace.com/static/59efaace4c0dbfc62d338aad/t/6924e4b81e8a200c58030579/1764025528088/CoevolutionaryAI+Runbook.pdf) for acclimating users supporting Coevolution Labs for Entrepreneurism.
 
-**Coevolutionary.AI Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. Through adaptive experimentation, AI gives us the ability to adjust experimental parameters (value props, customers, live results, etc...) as we work to test and validate hypotheses. As a result, the velocity of human compute increases exponentially with effective use of Paired Generative AI.
+**Coevolutionary.ai Hypothesis:** When AI coevolves through continuous entrepreneur interaction, it increases adaptive intelligence and accelerates the entrepreneur’s insight cycles. Through adaptive experimentation, AI gives us the ability to adjust experimental parameters (value props, customers, live results, etc...) as we work to test and validate hypotheses. As a result, the velocity of human compute increases exponentially with effective use of Paired Generative AI.
 
 **Testing the hypothesis:** Tracking mutual adaptation and learning speed through Human-AI engagement.​
 
