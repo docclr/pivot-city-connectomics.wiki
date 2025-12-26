@@ -8,6 +8,13 @@
 
 **Methodology:** Cognitive Lean Loop, this approach is built upon the Lean Startup Methodology. Where the Lean Methodology emphasizes value and growth hypotheses, Pivot.City emphasizes the Coevolution Hypothesis and Coevolution Paths (Sense > Dialogue > **State** > **Compute** > **Prescribe** > Regenerate).
 
+**Governance**
+* Manifesto
+* Network Architecture 
+* PIAF Node
+* ADP
+* Measurements 
+
 **Practical Applications**
 * **Context:** Paired Generative AI Input (Human + AI) > Human Only Input
 * **State:** Capturing the state of a venture H2H vs H2A (Sense > Dialogue > State)
