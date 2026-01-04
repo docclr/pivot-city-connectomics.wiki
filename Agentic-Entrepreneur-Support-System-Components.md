@@ -20,5 +20,6 @@
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Coevolutionary.AI Metrics
 > * Cognitive Lean Loop
+> * Entrepreneur Fitness Indicators (EFI)
 > * Network of Trusts Matrix
 > * x904
