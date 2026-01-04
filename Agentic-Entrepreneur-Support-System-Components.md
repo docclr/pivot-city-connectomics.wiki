@@ -15,6 +15,7 @@
 **Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
 > * 842 Loop
 > * ADP Canvas
+> * ADP Tooling Table
 > * Co-entrepreneurship Runbook (M)
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Cognitive Lean Loop
