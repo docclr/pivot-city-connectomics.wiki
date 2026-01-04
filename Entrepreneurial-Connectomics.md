@@ -19,7 +19,6 @@ Overall my approach to this work evolved from my own development of a Unified Mo
 
 **Milestone (2025)** Developed AI Readiness Framework for Economic Development in what I would consider the last mile of this work (2025): AI Theses > ANA (Framework State) > ASCP (Flow State) > Agentic Entrepreneur Support (System) > Autopoiesis (Continuous)
 
-<img width="424" height="436" alt="image" src="https://github.com/user-attachments/assets/748171bb-45f5-45da-85c4-4e7552accd15" /> 
 <img width="394" height="436" alt="Cognitive Lean Loop Matrix" src="https://github.com/user-attachments/assets/72b236c3-4d35-42ec-a5f7-eb7093c12e2e" />
 
 The Last Mile Completion = Entrepreneurial Autopoiesis (Coevolution)
