@@ -10,11 +10,11 @@
 
 **Methodology:** [Entrepreneur Connectome](https://github.com/docclr/pivot-city-connectomics/wiki/Entrepreneurial-Connectomics)
 
-**HAI Mechanism:** PIAF Framework (Embedded Adaptive Governance)
+**Adaptive Governance Layer:** HAI Covenant for Entrepreneur Support 
 
 **Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
-> * ADP Canvas
 > * 842 Loop
+> * ADP Canvas
 > * Co-entrepreneurship Runbook (M)
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Cognitive Lean Loop
