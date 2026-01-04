@@ -13,9 +13,9 @@
 **HAI Mechanism:** PIAF Framework (Embedded Adaptive Governance)
 
 **Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
+> * ADP Canvas
 > * 842 Loop
 > * Co-entrepreneurship Runbook (M)
-> * Coevolutionary.AI Canvas
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Cognitive Lean Loop
 > * Network of Trusts Matrix
