@@ -1,4 +1,4 @@
-**Origin Story:** [The Lean StartUp Principles](https://theleanstartup.com/principles)
+**Origin Story:** [The Lean StartUp Principles](https://theleanstartup.com/principles), InJ, and Permissioned Blockchain 
 
 **System Name Descriptor:** Agentic Entrepreneur Support System
 
