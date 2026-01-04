@@ -18,6 +18,7 @@
 > * ADP Tooling Table
 > * Co-entrepreneurship Runbook (M)
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
+> * Coevolutionary.AI Metrics
 > * Cognitive Lean Loop
 > * Network of Trusts Matrix
 > * x904
