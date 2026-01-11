@@ -3,6 +3,7 @@
 **System Name Descriptor:** Agentic Entrepreneur Support System
 > * AESS Value Props
 > * AESS Paradoxes
+> * Provider Pain Points
 
 **System Ethos:** [Coevolutionary.AI in entrepreneurism](https://img1.wsimg.com/blobby/go/5666c3ea-7f35-4b25-8dae-0134c8e061fc/downloads/0b709bf7-4df7-45ca-9275-add3b22df866/PCTY%20CoEvolution%20Model.png?ver=1764012980261)
 
