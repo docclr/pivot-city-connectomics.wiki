@@ -25,5 +25,6 @@
 > * Coevolutionary.AI Metrics
 > * Cognitive Lean Loop
 > * Entrepreneur Fitness Indicators (EFI)
+> * FLIPSS: Canvas, Runbook, & LV Checks
 > * Network of Trusts Matrix
 > * x904
