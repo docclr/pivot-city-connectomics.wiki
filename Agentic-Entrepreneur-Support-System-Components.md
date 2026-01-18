@@ -32,3 +32,8 @@
 > * FLIPSS: Canvas, Runbook, & LV Checks
 > * Network of Trusts Matrix
 > * x904
+
+**New Research Areas**
+> * Agentic Delegation in Education
+> * Entrepreneur Connectomics
+> * Entrepreneur Learning Velocity
