@@ -1,4 +1,4 @@
-**Coevolutionary.ai** is a method of leveraging Generative AI and Coevolution Paths to empower entrepreneur support.
+**Coevolutionary.ai in Entrepreneurship** is a method of leveraging Generative AI and Coevolution Paths to empower entrepreneur support. Its interaction and purpose is to increase learning velocity and compound entrepreneurial intelligence.
 
 **Coevolutionary.ai Runbook** [Download Core Document](https://static1.squarespace.com/static/59efaace4c0dbfc62d338aad/t/6924e4b81e8a200c58030579/1764025528088/CoevolutionaryAI+Runbook.pdf) for acclimating users supporting Coevolution Labs for Entrepreneurism.
 * CoEntrepreneurship Lab Runbook
