@@ -16,10 +16,14 @@
 
 **Adaptive Governance Layer:** HAI Covenant for Entrepreneur Support 
 
-**Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
-> * 842 Loop
+**Interaction and Purpose:**
 > * ADP Canvas
 > * ADP Tooling Table
+> * Coevolutionary.AI Network of Trusts
+> * Coevolutionary.AI Personas
+
+**Tools:** AESS tools that facilitate the workflows of Human-Centered AI collaborations in entrepreneurism- 
+> * 842 Loop
 > * Co-entrepreneurship Runbook (M)
 > * [Coevolutionary.AI Runbook (V)](https://www.innovators-journey.com/s/CoevolutionaryAI-Runbook.pdf)
 > * Coevolutionary.AI Metrics
