@@ -3,6 +3,7 @@
 **System Name Descriptor:** Agentic Entrepreneur Support System
 > * AESS Value Props
 > * AESS Paradoxes
+> * AESS Practitioner Maturity Model
 > * AESS Transformation
 > * Provider Pain Points
 
