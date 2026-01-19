@@ -10,7 +10,7 @@
 
 **Manifestos:** 
 > * Connectome Practitioner Pledge
-> * Entrepreneur Connectome Practitioner Manifesto
+> * [AESS Practitioner Manifesto](www.innovators-journey.com/inj-home/2026/1/19/entrepreneur-connectome-practitioner-manifesto)
 > * [HAI Innovation Manifesto](https://www.innovators-journey.com/inj-home/2018/6/25/jacksonville-fl-as-a-laboratory-for-coevolutionary-entrepreneurship)
 
 **Infrastructure:** [Agentic Network Architecture](https://img1.wsimg.com/blobby/go/5666c3ea-7f35-4b25-8dae-0134c8e061fc/downloads/20384493-6f96-49b6-baf3-57957d3839f7/The%2BAESS.pdf?ver=1754334559291)
