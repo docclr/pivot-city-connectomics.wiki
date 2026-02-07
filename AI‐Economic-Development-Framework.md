@@ -23,5 +23,6 @@ Focused on applications of AI technologies to economic development systems throu
 > * AI Champions of the Workforce (Certifications | Micro-Learning | Advanced Education)
 > * <img width="600" height="350" alt="Pivot City AI Skills Map" src="https://github.com/user-attachments/assets/78263384-539e-4be6-a66b-539053ef5bb8" />
 > * Jacksonville (FL) AI Readiness Framework: Cultivation*, Ethics & Social Impact, Governance & Security, Infrastructure & Data Ecosystem, Innovation*, Talent*
+> * VARK-G (2/7/2026)
 
 
