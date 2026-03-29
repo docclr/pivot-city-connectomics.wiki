@@ -30,15 +30,11 @@ Focused on applications of AI technologies to economic development systems throu
 > * Charter Development
 > * Policy Framework Development
 **AI-Literacy Framework for Economic Development:**
-> 1. 1. AI-Technology: Physical and Spatial AI
-> 1. 1. AI Stages of Development: Rules-based system (pre-AI), Supervised Learning, Machine Learning, Deep Learning, GenAI, Agentic AI, Physical/Embidied AI
-> 1. 1. AI Stages of Readiness: Discovering, Aspiring, Accelerating, Leading
-> 1. 1. Workplace AI w/Delegation 
-> 1. 1. Agentic AI (Plan, Decide, Learn)
-> 1. 1. GenAI (Think, Learn)
-> 1. 1. Physical AI (Decide, Execute)
-> 1. 1. Predictive AI (Inform, Learn, Think)
-> 1. 1. Workforce (Skills Clusters/Lightcast (2025): AI Ethics, Governance & Regulation,Artificial Intelligence*,Autonomous Driving,Generative AI*,Machine Learning,Natural Language Processing,Neural Networks,Robotics,Visual Image Recognition
-> 1. 1. Human Agency: Agentic Workflow Development, Limit Human Atrophy, Cognitive Augmentation, RLHF
+> 1. AI-Technology: Physical and Spatial AI
+> 1. AI Stages of Development: Rules-based system (pre-AI), Supervised Learning, Machine Learning, Deep Learning, GenAI, Agentic AI, Physical/Embidied AI
+> 1. AI Stages of Readiness: Discovering, Aspiring, Accelerating, Leading
+> 1. Workplace AI w/Delegation: Agentic AI (Plan, Decide, Learn), GenAI (Think, Learn), Physical AI (Decide, Execute), Predictive AI (Inform, Learn, Think)
+> 1. Workforce (Skills Clusters/Lightcast (2025): AI Ethics, Governance & Regulation,Artificial Intelligence*,Autonomous Driving,Generative AI*,Machine Learning,Natural Language Processing,Neural Networks,Robotics,Visual Image Recognition
+> 1. Human Agency: Agentic Workflow Development, Limit Human Atrophy, Cognitive Augmentation, RLHF
 
 
